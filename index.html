@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vannakorn Mongkol</title>
+<meta name="claude:search" content="Academic portfolio of Vannakorn Mongkol, a researcher in thermal engineering and bioheat transfer. Shows research areas, experience, education, publications, talks and contact links in a clean single-page layout. Also a personal website or online CV.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* plan: cool white, ink blue, heat accent; year column + content, thermal scale rule */
+:root{--bg:#f7f9fb;--card:#fff;--ink:#15263a;--muted:#54667a;--line:#d8e0e8;--hot:#b3401e;--scale:linear-gradient(90deg,#2b4c9b,#3a9bb5,#e8b43a,#c4451f)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1722;--card:#172231;--ink:#e6edf5;--muted:#9fb0c3;--line:#2b3a4d;--hot:#ff8a62;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1722;--card:#172231;--ink:#e6edf5;--muted:#9fb0c3;--line:#2b3a4d;--hot:#ff8a62;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.3;margin:0;text-wrap:balance}
+a{color:var(--hot)}a:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.w{max-width:880px;margin:auto;padding-inline:20px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>nav{border-bottom:1px solid var(--line)}nav div{display:flex;flex-wrap:wrap;gap:6px 24px;padding-block:14px}nav a{color:var(--muted);text-decoration:none;font-size:14px}</style>
+<nav><div class="w"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#contact">Contact</a></div></nav>
+<style>
+header{display:flex;flex-wrap:wrap-reverse;gap:32px;align-items:center;padding-block:48px}header>div{flex:1 1 360px}
+h1{font-size:clamp(32px,6vw,48px)}header img{width:200px;height:200px;object-fit:cover;border-radius:50%;background:#fff;border:1px solid var(--line)}
+.bar{height:4px;width:160px;background:var(--scale);margin:18px 0}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.links a{border:1px solid var(--hot);border-radius:4px;padding:7px 16px;text-decoration:none}
+</style>
+<header class="w"><div><h1>Vannakorn Mongkol, PhD</h1><div class="bar"></div>
+<p>Researcher in thermal engineering with expertise in mathematical modeling, computational simulation, and experimental research. Experienced in integrating fundamental engineering principles with biomedical applications, international research collaboration, and academic teaching and student mentoring.</p>
+<div class="links"><a href="https://scholar.google.com/citations?user=KoqXVQ4AAAAJ&amp;hl=en">Google Scholar</a><a href="mailto:vannakorn.mo@gmail.com">Email</a></div></div>
+<img src="photo.jpg" alt="Portrait of Vannakorn Mongkol"></header>
+<main class="w">
+<style>
+section{padding-block:32px;border-top:1px solid var(--line)}h2{font-size:26px;margin-bottom:20px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.two>div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px}.two ul{margin:8px 0 0;padding-left:18px}
+.eq{overflow-x:auto;white-space:nowrap;text-align:center;font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:18px;padding:20px 0 4px}.cap{text-align:center;color:var(--muted);font-size:13px;margin:0}
+</style>
+<section id="research"><h2>Research</h2><div class="two">
+<div><h3>Core research areas</h3><ul><li>Heat and Mass Transfer</li><li>Bioheat Transfer</li><li>Phase Change and Thermomechanics</li><li>Energy-Based Medical Therapies</li></ul></div>
+<div><h3>Computational modeling &amp; tools</h3><ul><li>COMSOL Multiphysics</li><li>Coupled Multiphysics Modeling</li><li>Non-Fourier and Porous-Media Models</li><li>Numerical Analysis and Model Validation</li></ul></div></div>
+<div class="eq">ρc ∂T/∂t = ∇·(k∇T) + ρ<sub>b</sub>c<sub>b</sub>ω<sub>b</sub>(T<sub>b</sub> − T) + Q<sub>met</sub> + Q<sub>ext</sub></div><p class="cap">Pennes bioheat equation</p></section>
+<style>
+.list{list-style:none;margin:0;padding:0;display:grid;gap:26px}.list>li{display:grid;grid-template-columns:110px 1fr;gap:16px}
+.y{color:var(--hot);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums}.list h3{font-size:18px}.list p{margin:4px 0 0;color:var(--muted);font-size:15px}.list b{color:var(--ink)}.list ul{padding-left:18px;margin:8px 0 0}
+@media(max-width:520px){.list>li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="experience"><h2>Research &amp; academic experience</h2><ul class="list"><li><span class="y">2026</span><div><h3>Postdoctoral Researcher</h3><p>Department of Mechanical Engineering, Faculty of Engineering, Thammasat University, Thailand</p><ul><li>Develop coupled mathematical models of heat and mass transfer, phase transition, and tissue deformation.</li><li>Conduct experiments for parameter estimation and model validation.</li><li>Assign research topics and supervise undergraduate and master's research projects.</li><li>Collaborate internationally and prepare peer-reviewed manuscripts.</li></ul></div></li><li><span class="y">2024–2025</span><div><h3>Visiting Scholar</h3><p>University of California, Riverside, USA</p><ul><li>Conducted collaborative research on advanced heat transfer modeling in porous biological media, with an emphasis on evaporation-induced phenomena during microwave ablation.</li><li>Contributed to theoretical model development and peer-reviewed publications.</li></ul></div></li><li><span class="y">2019–Present</span><div><h3>Teaching and Research Assistant</h3><p>Department of Mechanical Engineering, Faculty of Engineering, Thammasat University, Thailand</p><ul><li>Support undergraduate and graduate teaching and instructional material development.</li><li>Provide technical guidance in computational modeling and student research.</li></ul></div></li><li><span class="y">Service</span><div><h3>Ad Hoc Peer Reviewer</h3><p>Science &amp; Technology Asia (Scopus-indexed journal)</p></div></li></ul></section>
+<section id="education"><h2>Education</h2><ul class="list"><li><span class="y">2019–2025</span><div><h3>Doctor of Philosophy in Engineering</h3><p>Thammasat University, Thailand<br>Royal Golden Jubilee Ph.D. Program (RGJ.23)</p></div></li><li><span class="y">2015–2019</span><div><h3>Bachelor of Engineering in Mechanical Engineering (Second-Class Honors)</h3><p>Ubon Ratchathani University, Thailand</p></div></li></ul></section>
+<section id="publications"><h2>Journal publications</h2><ul class="list"><li><span class="y">2027</span><div><h3>Evaporation-induced attenuation of tissue-blood interphase heat exchange during microwave ablation: Theory based on a δ-modified local thermal non-equilibrium model</h3><p><b>Mongkol, V.</b>, Vafai, K., Preechaphonkul, W., & Rattanadecho, P.</p><p><i>International Journal of Thermal Sciences, 231, 111271</i></p></div></li>
+<li><span class="y">2026</span><div><h3>Multiphysics simulation of laser tattoo removal and prediction of required sessions: Effects of fluence, ink concentration, and tattooed dermal thickness</h3><p><b>Mongkol, V.</b>, Preechaphonkul, W., Khumsupha, S., Junsook, K., & Rattanadecho, P.</p><p><i>International Communications in Heat and Mass Transfer, 175, 111192</i></p></div></li>
+<li><span class="y">2025</span><div><h3>Comparative analysis of heat transfer and thermal damage of living biological tissue incorporating local thermal non-equilibrium, dual-phase-lags, and bioheat equations</h3><p><b>Mongkol, V.</b>, Rattanadecho, P., Preechaphonkul, W., & Vafai, K.</p><p><i>Journal of Thermal Biology, 104343</i></p></div></li>
+<li><span class="y">2025</span><div><h3>Parametric analysis of wavelength-dependent laser heating in skin tissue using coupled light transport and DPL-based thermoelastic models</h3><p>Preechaphonkul, W., <b>Mongkol, V.</b>, Torsuwan, K., Ungpakorn, R., Hanawa, T., Promoppatum, P., & Srimaneepong, V.</p><p><i>Case Studies in Thermal Engineering, 73, 106568</i></p></div></li>
+<li><span class="y">2025</span><div><h3>Comparative analysis of repetitive pulsed and continuous laser heating in multi-layered skin: Bioheat vs. dual-phase lag model perspective</h3><p>Preechaphonkul, W., <b>Mongkol, V.</b>, Promoppatum, P., & Srimaneepong, V.</p><p><i>International Journal of Thermofluids, 101371</i></p></div></li>
+<li><span class="y">2025</span><div><h3>Numerical analysis of heat transfer and tissue deformation in liver cancer during microwave ablation: A comparison of bioheat and porous media models</h3><p>Preechaphonkul, W., <b>Mongkol, V.</b>, Sakonkanapong, A., & Rattanadecho, P.</p><p><i>Thermal Science and Engineering Progress, 64, 103739</i></p></div></li>
+<li><span class="y">2023</span><div><h3>Photo-thermo-mechanical model for laser hair removal simulation using multiphysics coupling of light transport, heat transfer, and mechanical deformation (case study)</h3><p><b>Mongkol, V.</b>, Preechaphonkul, W., & Rattanadecho, P.</p><p><i>Case Studies in Thermal Engineering, 41, 102562</i></p></div></li>
+<li><span class="y">2023</span><div><h3>Analyzing two laser thermal energy calculation equations: A comparison of Beer–Lambert’s law and light transport equation</h3><p>Saemathong, J., Pannucharoenwong, N., <b>Mongkol, V.</b>, Vongpradubchai, S., & Rattanadecho, P.</p><p><i>Engineered Science, 24(2), 912</i></p></div></li></ul></section>
+<section id="talks"><h2>Invited talks</h2><ul class="list"><li><span class="y">2026</span><div><h3>Multiphysics modeling of microwave-induced tissue shrinkage using a rectangular waveguide</h3><p>Invited Talk, COMSOL Conference 2026 Cambridge, Churchill College, University of Cambridge, United Kingdom, September 23–25, 2026</p></div></li></ul></section>
+<section><h2>Conference proceedings</h2><ul class="list"><li><span class="y">2026</span><div><h3>Numerical analysis of microwave heating of water: Effects of turntable</h3><p>Bussarakum, K., Ponglang, N., Thauan, M., Bhargava, D., <b>Mongkol, V.</b>, &amp; Rattanadecho, P. <i>Proceedings of the 3rd International Conference on Recent Advances in Fluid Mechanics and Nanoelectronics (ICRAFMN-2025)</i>, p. 139. Springer Nature. Bangkok, Thailand, October 29–31, 2025.</p></div></li></ul></section>
+<section id="contact"><h2>Contact</h2><p>Email: <a href="mailto:vannakorn.mo@gmail.com">vannakorn.mo@gmail.com</a><br><a href="https://scholar.google.com/citations?user=KoqXVQ4AAAAJ&amp;hl=en">Google Scholar profile</a></p></section>
+</main>
+</body></html>
